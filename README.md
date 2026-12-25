@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Operation Machine Avatars
 
 A 5-day, gamified intern quest. You get a small backend with hidden bugs, booby-trapped
@@ -36,3 +37,4 @@ Read [HANDOUT.md](HANDOUT.md) for the full rules, then [RULES.md](RULES.md). Do 
 a fork or a new branch, and put your notes in `submission/`.
 
 Everything here is fictional sample data. Nothing is real customer data or production code.
+>>>>>>>
